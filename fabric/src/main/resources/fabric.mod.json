@@ -15,13 +15,13 @@
   "environment": "client",
   "entrypoints": {
     "main": [
-      "org.daylight.fabric.MouseLockFabric"
+      "org.daylight.mouselock.fabric.MouseLockFabric"
     ],
     "client": [
-      "org.daylight.fabric.client.MouseLockFabricClient"
+      "org.daylight.mouselock.fabric.client.MouseLockFabricClient"
     ],
     "modmenu": [
-      "org.daylight.fabric.client.MouseLockModMenu"
+      "org.daylight.mouselock.fabric.client.MouseLockModMenu"
     ]
   },
   "mixins": [
