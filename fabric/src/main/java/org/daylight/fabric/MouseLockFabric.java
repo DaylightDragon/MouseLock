@@ -1,9 +1,9 @@
 package org.daylight.fabric;
 
-import fuzs.forgeconfigapiport.fabric.api.v5.ConfigRegistry;
+import fuzs.forgeconfigapiport.fabric.api.v6.ConfigRegistry;
+import fuzs.forgeconfigapiport.fabric.fml.config.ModConfig;
 import net.fabricmc.api.ModInitializer;
 
-import net.neoforged.fml.config.ModConfig;
 import org.daylight.MouseLock;
 import org.daylight.config.MouseLockConfig;
 import org.daylight.fabric.client.FabricCommands;

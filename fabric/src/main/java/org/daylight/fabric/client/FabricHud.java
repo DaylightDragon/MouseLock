@@ -9,9 +9,7 @@ public class FabricHud {
     public static void init() {
         HudElementRegistry.addLast(
                 Identifier.fromNamespaceAndPath(MouseLock.MOD_ID, "mouse_locked_text_overlay"),
-                (guiGraphics, deltaTracker) -> {
-                    MouseLockedOverlay.drawIfNeeded(guiGraphics);
-                }
+                MouseLockedOverlay::drawIfNeeded
         );
     }
 }
